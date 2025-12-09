@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Student Registration - HIPE University</title>
+
+    <!-- Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+   
+ 
+
+    <!-- Header Section -->
+    <header class="text-center py-4 bg-light shadow-sm">
+        <h2 class="fw-bold">HIPE University</h2>
+        <h4>New Student Registration</h4>
+        <p class="w-75 mx-auto">
+            Please complete the form below to register as a new student at HIPE University.
+        </p>
+    </header>
+ 
+
+    <!-- Main Content -->
+    <main class="container my-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-7 col-md-9 col-sm-12">
+
+                <div class="card p-4 shadow-lg">
+                    <h4 class="text-center mb-4">Registration Form</h4>
+
+                    <form
+                 action="https://formspree.io/f/xeoylnde" method="POST" >
+                        
+                        <!-- Names -->
+                        <div class="mb-3">
+                            <label class="form-label">First Name</label>
+                            <input type="text" class="form-control" placeholder="Enter first name" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Last Name</label>
+                            <input type="text" class="form-control" placeholder="Enter last name" required>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="mb-3">
+                            <label class="form-label">Email Address</label>
+                            <input type="email" class="form-control" placeholder="example@domain.com" required>
+                        </div>
+
+                        <!-- Phone -->
+                        <div class="mb-3">
+                            <label class="form-label">Phone Number</label>
+                            <input type="number" class="form-control" placeholder="+237 650 000 000" required>
+                        </div>
+
+                        <!-- DOB -->
+                        <div class="mb-3">
+                            <label class="form-label">Date of Birth</label>
+                            <input type="date" class="form-control" required>
+                        </div>
+
+                        <!-- Gender -->
+                        <div class="mb-3">
+                            <label class="form-label d-block">Gender</label>
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="radio" name="gender" required>
+                                <label class="form-check-label">Male</label>
+                            </div>
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="radio" name="gender">
+                                <label class="form-check-label">Female</label>
+                            </div>
+                              <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="radio" name="gender">
+                                <label class="form-check-label">others</label>
+                            </div>
+                        </div>
+
+                        <!-- Faculty -->
+                        <div class="mb-3">
+                            <label class="form-label">Faculty / School</label>
+                            <select class="form-select" required>
+                                <option value="">Select faculty</option>
+                                <option>Faculty of Engineering</option>
+                                <option>Faculty of Business</option>
+                                <option>Faculty of ICT</option>
+                                <option>Faculty of Agriculture</option>
+                            </select>
+                        </div>
+
+                        <!-- Program -->
+                        <div class="mb-3">
+                            <label class="form-label">Program of Study</label>
+                            <select class="form-select" required>
+                                <option value="">Select program</option>
+                                <option>Software Engineering</option>
+                                <option>Network Security</option>
+                                <option>Business Management</option>
+                                <option>Electrical Engineering</option>
+                            </select>
+                        </div>
+
+                        <!-- Level -->
+                        <div class="mb-3">
+                            <label class="form-label">Level</label>
+                            <select class="form-select" required>
+                                <option value="">Choose level</option>
+                                <option>level 1</option>
+                                <option>HND </option>
+                                <option>BTech 1</option>
+                                <option>Master</option>
+                            </select>
+                        </div>
+
+                        <!-- Mode of Study -->
+                        <div class="mb-3">
+                            <label class="form-label d-block">Mode of Study</label>
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="radio" name="mode" required>
+                                <label class="form-check-label">Full Time</label>
+                            </div>
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="radio" name="mode">
+                                <label class="form-check-label">Part Time</label>
+                            </div>
+                        </div>
+
+                        <!-- Address -->
+                        <div class="mb-3">
+                            <label class="form-label">Address</label>
+                            <textarea class="form-control" rows="3" placeholder="Enter your address" required></textarea>
+                        </div>
+
+                        <!-- Passwords -->
+                        <div class="mb-3">
+                            <label class="form-label">Password</label>
+                            <input type="password" class="form-control" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Confirm Password</label>
+                            <input type="password" class="form-control" required>
+                        </div>
+
+                        <!-- Checkbox -->
+                        <div class="mb-3 form-check">
+                            <input class="form-check-input" type="checkbox" required>
+                            <label class="form-check-label">I confirm that the information provided is correct</label>
+                        </div>
+
+                        <!-- Submit -->
+                        <div class="text-center">
+                            <button type="submit" class="btn btn-primary px-4 py-2">Submit Registration</button>
+                        </div>
+
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </main>
+      
+
+    <!-- Footer -->
+    <footer class="text-center py-3 mt-5 bg-light border-top">
+        <p class="mb-0">HIPE University</p>
+        <p class="mb-0">Your Name - Your Matricule</p>
+        <p class="mb-0">login@2025</p>
+    </footer>
+
+    <!-- Bootstrap JS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+   
+</body>
+</html>
